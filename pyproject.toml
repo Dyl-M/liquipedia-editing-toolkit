@@ -25,12 +25,12 @@ classifiers = [
 ]
 dependencies = [
     "beautifulsoup4==4.15.0",
-    "liquipydia==0.2.0",
+    "liquipydia==0.2.1",
     "pycountry==26.2.16",
     "pydantic==2.14.4",
-    "pydantic-settings==2.16.3",
+    "pydantic-settings==2.16.4",
     "requests==2.34.2",
-    "typer==0.29.3",
+    "typer==0.30.3",
 ]
 
 [project.scripts]
@@ -46,21 +46,21 @@ Changelog = "https://github.com/Dyl-M/liquipedia-editing-toolkit/blob/main/CHANG
 [dependency-groups]
 dev = [
     { include-group = "test" },
-    "ruff==0.17.6",
-    "mypy==2.4.1",
+    "ruff==0.17.8",
+    "mypy==2.5.0",
     "types-beautifulsoup4==4.12.0.20250516",
     "types-requests==2.33.0.20261030",
 ]
 test = [
     "pytest==9.2.0",
-    "coverage==7.17.5",
+    "coverage==7.18.1",
 ]
 docs = [
     "furo==2025.12.19",
-    "myst-parser==5.2.0",
+    "myst-parser==5.2.1",
     "sphinx==9.1.1",
     "sphinx-autobuild==2025.8.25",
-    "sphinx-autodoc-typehints==3.17.7",
+    "sphinx-autodoc-typehints==3.17.13",
     "sphinx-copybutton==0.5.2",
 ]
 
